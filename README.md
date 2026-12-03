@@ -5,6 +5,7 @@
 [![IDIM](https://raw.githubusercontent.com/Vizonex/IDIM-Badge/master/badge.svg)](https://github.com/Vizonex/IDIM-Badge)
 
 
+
 A low level Function packer & sender inspired by pluggy that is designed for mass sending
 as well as ignoring unneeded parameters before sending to a function allowing for large chainable callbacks to be possible in any configuration order.
 
